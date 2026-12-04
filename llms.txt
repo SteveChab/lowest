@@ -19,4 +19,5 @@ Long, slow, instrumental music made for prayer and intercession. Think neoclassi
 <!-- gen:llms-links -->
 - Bandcamp: https://lowesthallowed.bandcamp.com
 - YouTube: https://www.youtube.com/@lowesthallowed
+- Facebook: https://facebook.com/lowesthallowed
 <!-- /gen:llms-links -->

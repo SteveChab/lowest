@@ -44,10 +44,11 @@ WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", 
 ICONS = {
     "bandcamp": ("Bandcamp", '<path fill="currentColor" d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/>'),
     "youtube": ("YouTube", '<path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/>'),
+    "facebook": ("Facebook", '<path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/>'),
     "spotify": ("Spotify", '<circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M6 9.3c4.4-1.2 9.2-.8 12.6 1.3M6.8 12.9c3.6-.9 7.1-.6 9.9 1.1M7.5 16.3c2.8-.7 5.4-.4 7.6.9" fill="none" stroke="#0b0c0d" stroke-width="1.8" stroke-linecap="round"/>'),
     "apple_music": ("Apple Music", '<path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.7" fill="currentColor"/><circle cx="16.5" cy="16" r="2.7" fill="currentColor"/>'),
 }
-SOCIAL = ["bandcamp", "youtube", "spotify", "apple_music"]
+SOCIAL = ["bandcamp", "youtube", "facebook", "spotify", "apple_music"]
 GENRES = ["Christian dark ambient", "Dungeon synth", "Unblack", "Neoclassical ambient"]
 
 
